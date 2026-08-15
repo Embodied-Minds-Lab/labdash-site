@@ -1,0 +1,7428 @@
+{
+  "generated_at": "2026-12-12T19:15:06+00:00",
+  "generated_local": "2026-12-12 14:15",
+  "collect_seconds": 3.9,
+  "host": "holy7c24403.rc.fas.harvard.edu",
+  "cluster": "Cannon",
+  "accounts": [
+    "ydu_lab",
+    "kempner_ydu_lab"
+  ],
+  "groups": [
+    "ydu_lab",
+    "kempner_ydu_lab"
+  ],
+  "jobs": {
+    "running": [
+      {
+        "jobid": "1809005",
+        "user": "xswu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "wristrot_20k",
+        "nodelist": "holygpu7c2316",
+        "reason": "",
+        "elapsed_s": 48173,
+        "limit_s": 172800,
+        "gpus": 8,
+        "cpus": 64,
+        "mem_bytes": 644245094400,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1778803",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "rlinf-wan-fair",
+        "nodelist": "holygpu7c1931",
+        "reason": "",
+        "elapsed_s": 52982,
+        "limit_s": 172800,
+        "gpus": 4,
+        "cpus": 48,
+        "mem_bytes": 644245094400,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1484406",
+        "user": "junxuans",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "TEMHS-arm_c4",
+        "nodelist": "holygpu8a13501",
+        "reason": "",
+        "elapsed_s": 9559,
+        "limit_s": 16200,
+        "gpus": 4,
+        "cpus": 8,
+        "mem_bytes": 257698037760,
+        "nodes": 1,
+        "gpu_model": "H100"
+      },
+      {
+        "jobid": "1963654",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "rlinf-wan-fair",
+        "nodelist": "holygpu7c2334",
+        "reason": "",
+        "elapsed_s": 1917,
+        "limit_s": 172800,
+        "gpus": 4,
+        "cpus": 48,
+        "mem_bytes": 644245094400,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1983154",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "rlinf-wan-grad",
+        "nodelist": "holygpu7c2110",
+        "reason": "",
+        "elapsed_s": 1806,
+        "limit_s": 4500,
+        "gpus": 4,
+        "cpus": 48,
+        "mem_bytes": 644245094400,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1846391",
+        "user": "zhentingqi",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h100",
+        "state": "R",
+        "name": "cs243-detect-live",
+        "nodelist": "holygpu8a11603",
+        "reason": "",
+        "elapsed_s": 40110,
+        "limit_s": 86400,
+        "gpus": 2,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H100"
+      },
+      {
+        "jobid": "1925226",
+        "user": "zhentingqi",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h100",
+        "state": "R",
+        "name": "cs243-detect-live",
+        "nodelist": "holygpu8a17303",
+        "reason": "",
+        "elapsed_s": 22020,
+        "limit_s": 86400,
+        "gpus": 2,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H100"
+      },
+      {
+        "jobid": "1925248",
+        "user": "zhentingqi",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h100",
+        "state": "R",
+        "name": "cs243-detect-live",
+        "nodelist": "holygpu8a17302",
+        "reason": "",
+        "elapsed_s": 18286,
+        "limit_s": 86400,
+        "gpus": 2,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H100"
+      },
+      {
+        "jobid": "1925249",
+        "user": "zhentingqi",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h100",
+        "state": "R",
+        "name": "cs243-detect-live",
+        "nodelist": "holygpu8a11501",
+        "reason": "",
+        "elapsed_s": 17166,
+        "limit_s": 86400,
+        "gpus": 2,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H100"
+      },
+      {
+        "jobid": "1951589",
+        "user": "xmyang",
+        "account": "ydu_lab",
+        "partition": "seas_gpu",
+        "state": "R",
+        "name": "collective-local-model",
+        "nodelist": "holygpu8a31306",
+        "reason": "",
+        "elapsed_s": 14009,
+        "limit_s": 43200,
+        "gpus": 2,
+        "cpus": 16,
+        "mem_bytes": 68719476736,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1925269",
+        "user": "zhentingqi",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h100",
+        "state": "R",
+        "name": "cs243-detect-live",
+        "nodelist": "holygpu8a13104",
+        "reason": "",
+        "elapsed_s": 9560,
+        "limit_s": 86400,
+        "gpus": 2,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H100"
+      },
+      {
+        "jobid": "1925273",
+        "user": "zhentingqi",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h100",
+        "state": "R",
+        "name": "cs243-detect-live",
+        "nodelist": "holygpu8a11503",
+        "reason": "",
+        "elapsed_s": 6320,
+        "limit_s": 86400,
+        "gpus": 2,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H100"
+      },
+      {
+        "jobid": "1978249",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "rlinf-eval",
+        "nodelist": "holygpu7c1913",
+        "reason": "",
+        "elapsed_s": 184,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1118626",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a05602",
+        "reason": "",
+        "elapsed_s": 167075,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118645",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a05404",
+        "reason": "",
+        "elapsed_s": 167072,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118647",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a03303",
+        "reason": "",
+        "elapsed_s": 167068,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118665",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a06602",
+        "reason": "",
+        "elapsed_s": 167068,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118666",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a03303",
+        "reason": "",
+        "elapsed_s": 167063,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118674",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a05301",
+        "reason": "",
+        "elapsed_s": 167059,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118726",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a06403",
+        "reason": "",
+        "elapsed_s": 167059,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118741",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a05401",
+        "reason": "",
+        "elapsed_s": 167054,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118773",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a03104",
+        "reason": "",
+        "elapsed_s": 167050,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118779",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a06202",
+        "reason": "",
+        "elapsed_s": 167040,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118809",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a05104",
+        "reason": "",
+        "elapsed_s": 167033,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1118830",
+        "user": "zoewu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h200",
+        "state": "R",
+        "name": "flux_seeds",
+        "nodelist": "holygpu8a06101",
+        "reason": "",
+        "elapsed_s": 167033,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1365790",
+        "user": "xmyang",
+        "account": "ydu_lab",
+        "partition": "gpu",
+        "state": "R",
+        "name": "reputation_v4",
+        "nodelist": "holygpu8a22304",
+        "reason": "",
+        "elapsed_s": 128826,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1521533",
+        "user": "xmyang",
+        "account": "ydu_lab",
+        "partition": "seas_gpu",
+        "state": "R",
+        "name": "reputation_v4_control",
+        "nodelist": "holygpu8a31106",
+        "reason": "",
+        "elapsed_s": 102490,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1634732",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "beta_owt_lmsep",
+        "nodelist": "holygpu7c1731",
+        "reason": "",
+        "elapsed_s": 82539,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1658428",
+        "user": "xczhang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "g1_agy_c1",
+        "nodelist": "holygpu7c1713",
+        "reason": "",
+        "elapsed_s": 77467,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 15,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1658825",
+        "user": "xczhang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "g1_agy_c2",
+        "nodelist": "holygpu7c1716",
+        "reason": "",
+        "elapsed_s": 77359,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 15,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1659538",
+        "user": "xczhang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "g1cc_dev",
+        "nodelist": "holygpu7c1913",
+        "reason": "",
+        "elapsed_s": 77240,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 15,
+        "mem_bytes": 188978561024,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1664781",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "owtlad_nopft",
+        "nodelist": "holygpu7c2113",
+        "reason": "",
+        "elapsed_s": 76316,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1664833",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "owtlad_pft",
+        "nodelist": "holygpu7c2113",
+        "reason": "",
+        "elapsed_s": 76297,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1634720",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "beta_owt_v2corr",
+        "nodelist": "holygpu7c1910",
+        "reason": "",
+        "elapsed_s": 75384,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "716831",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "beta_dlongc_lr5",
+        "nodelist": "holygpu7c1910",
+        "reason": "",
+        "elapsed_s": 74775,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1677075",
+        "user": "xczhang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "g1cc_dev",
+        "nodelist": "holygpu7c1916",
+        "reason": "",
+        "elapsed_s": 73329,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 15,
+        "mem_bytes": 188978561024,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "286142",
+        "user": "wiko",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "mxo946",
+        "nodelist": "holygpu8a19302",
+        "reason": "",
+        "elapsed_s": 73166,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 12,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1677879",
+        "user": "xczhang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "g1_agy_c3",
+        "nodelist": "holygpu7c1713",
+        "reason": "",
+        "elapsed_s": 73006,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 15,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1677920",
+        "user": "xczhang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "g1_agy_c4",
+        "nodelist": "holygpu7c1916",
+        "reason": "",
+        "elapsed_s": 73000,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 15,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1712618",
+        "user": "xczhang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "g1cc_dev",
+        "nodelist": "holygpu7c2331",
+        "reason": "",
+        "elapsed_s": 65219,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 15,
+        "mem_bytes": 188978561024,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1712629",
+        "user": "xczhang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "g1cc_dev",
+        "nodelist": "holygpu7c1731",
+        "reason": "",
+        "elapsed_s": 65215,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 15,
+        "mem_bytes": 188978561024,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1711791",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "beta_owt_v2corr_pftg",
+        "nodelist": "holygpu7c2310",
+        "reason": "",
+        "elapsed_s": 63995,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1755936",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqzx",
+        "nodelist": "holygpu7c2113",
+        "reason": "",
+        "elapsed_s": 49192,
+        "limit_s": 172740,
+        "gpus": 1,
+        "cpus": 12,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1828183",
+        "user": "runhanhuang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "cs243-dr-wsr-2",
+        "nodelist": "holygpu8a10501",
+        "reason": "",
+        "elapsed_s": 45346,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1828206",
+        "user": "runhanhuang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "cs243-dr-bcp-0",
+        "nodelist": "holygpu8a05301",
+        "reason": "",
+        "elapsed_s": 45078,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1828229",
+        "user": "runhanhuang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "cs243-dr-bcp-1",
+        "nodelist": "holygpu8a09401",
+        "reason": "",
+        "elapsed_s": 45030,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1828164",
+        "user": "runhanhuang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "cs243-dr-wsr-1",
+        "nodelist": "holygpu8a03503",
+        "reason": "",
+        "elapsed_s": 44983,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1828145",
+        "user": "runhanhuang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "cs243-dr-wsr-0",
+        "nodelist": "holygpu8a03103",
+        "reason": "",
+        "elapsed_s": 44930,
+        "limit_s": 86400,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 214748364800,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1872757",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "ls365-r2",
+        "nodelist": "holygpu7c1910",
+        "reason": "",
+        "elapsed_s": 32497,
+        "limit_s": 79200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 161061273600,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1928578",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqm1",
+        "nodelist": "holygpu8a19102",
+        "reason": "",
+        "elapsed_s": 24284,
+        "limit_s": 86340,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 171798691840,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1932755",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqf1",
+        "nodelist": "holygpu8a05203",
+        "reason": "",
+        "elapsed_s": 23205,
+        "limit_s": 86340,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 171798691840,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1932761",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqf2",
+        "nodelist": "holygpu8a06104",
+        "reason": "",
+        "elapsed_s": 23205,
+        "limit_s": 86340,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 171798691840,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1936622",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqf3",
+        "nodelist": "holygpu7c2331",
+        "reason": "",
+        "elapsed_s": 21711,
+        "limit_s": 86340,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 171798691840,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1928604",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqm2a",
+        "nodelist": "holygpu8a19506",
+        "reason": "",
+        "elapsed_s": 14509,
+        "limit_s": 86340,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 171798691840,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1928626",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqm2b",
+        "nodelist": "holygpu8a19506",
+        "reason": "",
+        "elapsed_s": 14509,
+        "limit_s": 86340,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 171798691840,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1951771",
+        "user": "yuyaomit",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "e3_indep_code",
+        "nodelist": "holygpu8a05301",
+        "reason": "",
+        "elapsed_s": 13910,
+        "limit_s": 28800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1952309",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqm4",
+        "nodelist": "holygpu8a17401",
+        "reason": "",
+        "elapsed_s": 12323,
+        "limit_s": 86340,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 171798691840,
+        "nodes": 1,
+        "gpu_model": "H100"
+      },
+      {
+        "jobid": "1959528",
+        "user": "yuyaomit",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "e3_cascade",
+        "nodelist": "holygpu8a05401",
+        "reason": "",
+        "elapsed_s": 10226,
+        "limit_s": 28800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1959529",
+        "user": "yuyaomit",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "e3_joint",
+        "nodelist": "holygpu8a05503",
+        "reason": "",
+        "elapsed_s": 10226,
+        "limit_s": 28800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1959530",
+        "user": "yuyaomit",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "e3_indep_math",
+        "nodelist": "holygpu8a06404",
+        "reason": "",
+        "elapsed_s": 10226,
+        "limit_s": 28800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1959535",
+        "user": "yuyaomit",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "e4_dev1_sft",
+        "nodelist": "holygpu8a09603",
+        "reason": "",
+        "elapsed_s": 10226,
+        "limit_s": 28800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1959537",
+        "user": "yuyaomit",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "e4_dev1_fin",
+        "nodelist": "holygpu8a10501",
+        "reason": "",
+        "elapsed_s": 9733,
+        "limit_s": 28800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1965252",
+        "user": "xmyang",
+        "account": "ydu_lab",
+        "partition": "seas_gpu",
+        "state": "R",
+        "name": "cs_b",
+        "nodelist": "holygpu8a25306",
+        "reason": "",
+        "elapsed_s": 7664,
+        "limit_s": 36000,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1965257",
+        "user": "xmyang",
+        "account": "ydu_lab",
+        "partition": "seas_gpu",
+        "state": "R",
+        "name": "cs_b",
+        "nodelist": "holygpu8a31202",
+        "reason": "",
+        "elapsed_s": 7664,
+        "limit_s": 36000,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1977593",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "R",
+        "name": "ls365-aux-holdout",
+        "nodelist": "holygpu7c2310",
+        "reason": "",
+        "elapsed_s": 2187,
+        "limit_s": 14400,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 161061273600,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1968356",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-x5-s1",
+        "nodelist": "holygpu8a19201",
+        "reason": "",
+        "elapsed_s": 1994,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968359",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-x5-s2",
+        "nodelist": "holygpu8a19201",
+        "reason": "",
+        "elapsed_s": 1959,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968374",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-x5-s3",
+        "nodelist": "holygpu8a19201",
+        "reason": "",
+        "elapsed_s": 1959,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968376",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-x1-s1",
+        "nodelist": "holygpu8a19203",
+        "reason": "",
+        "elapsed_s": 1924,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968382",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-x1-s2",
+        "nodelist": "holygpu8a19203",
+        "reason": "",
+        "elapsed_s": 1924,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968385",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-x1-s3",
+        "nodelist": "holygpu8a19203",
+        "reason": "",
+        "elapsed_s": 1889,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968388",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-y5-s1",
+        "nodelist": "holygpu8a19203",
+        "reason": "",
+        "elapsed_s": 1889,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968389",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-y5-s2",
+        "nodelist": "holygpu8a19204",
+        "reason": "",
+        "elapsed_s": 1889,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1983001",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "R",
+        "name": "e6",
+        "nodelist": "holygpu8a19301",
+        "reason": "",
+        "elapsed_s": 1886,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968391",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-y5-s3",
+        "nodelist": "holygpu8a19301",
+        "reason": "",
+        "elapsed_s": 1854,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968393",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-y1-s1",
+        "nodelist": "holygpu8a19302",
+        "reason": "",
+        "elapsed_s": 1854,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968395",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-y1-s2",
+        "nodelist": "holygpu8a19302",
+        "reason": "",
+        "elapsed_s": 1854,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968397",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "esdr-y1-s3",
+        "nodelist": "holygpu8a19303",
+        "reason": "",
+        "elapsed_s": 1819,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968431",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "es-x5-s1",
+        "nodelist": "holygpu8a19303",
+        "reason": "",
+        "elapsed_s": 1819,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968435",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "es-x5-s2",
+        "nodelist": "holygpu8a19306",
+        "reason": "",
+        "elapsed_s": 1819,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968437",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "es-x5-s3",
+        "nodelist": "holygpu8a19306",
+        "reason": "",
+        "elapsed_s": 1784,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968443",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "es-x1-s1",
+        "nodelist": "holygpu8a19306",
+        "reason": "",
+        "elapsed_s": 1784,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968445",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "es-x1-s2",
+        "nodelist": "holygpu8a19403",
+        "reason": "",
+        "elapsed_s": 1748,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1968450",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "es-x1-s3",
+        "nodelist": "holygpu8a19403",
+        "reason": "",
+        "elapsed_s": 1748,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1928627",
+        "user": "susielu",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "R",
+        "name": "bqm3",
+        "nodelist": "holygpu8a19603",
+        "reason": "",
+        "elapsed_s": 760,
+        "limit_s": 86340,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 171798691840,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1952238",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "R",
+        "name": "e6",
+        "nodelist": "holygpu8a31305",
+        "reason": "",
+        "elapsed_s": 719,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1955300",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "R",
+        "name": "e6",
+        "nodelist": "holygpu8a19103",
+        "reason": "",
+        "elapsed_s": 719,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "1958329",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "R",
+        "name": "e6",
+        "nodelist": "holygpu8a19403",
+        "reason": "",
+        "elapsed_s": 65,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "847188",
+        "user": "bradya",
+        "account": "ydu_lab",
+        "partition": "sapphire",
+        "state": "R",
+        "name": "claude-rax-mpc",
+        "nodelist": "holy8a26107",
+        "reason": "",
+        "elapsed_s": 224602,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 8,
+        "mem_bytes": 34359738368,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "66851014",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "R",
+        "name": "diffusion_session",
+        "nodelist": "holy7c06103",
+        "reason": "",
+        "elapsed_s": 221953,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1227323",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "intermediate",
+        "state": "R",
+        "name": "archeval-t12-astra62-long2",
+        "nodelist": "holy8a32401",
+        "reason": "",
+        "elapsed_s": 155780,
+        "limit_s": 432000,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1317901",
+        "user": "haonan",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "R",
+        "name": "agent-host",
+        "nodelist": "holy7c04111",
+        "reason": "",
+        "elapsed_s": 138573,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 8,
+        "mem_bytes": 34359738368,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "320645",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "R",
+        "name": "archwriting_session",
+        "nodelist": "holy7c04201",
+        "reason": "",
+        "elapsed_s": 84407,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1757540",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "seas_compute",
+        "state": "R",
+        "name": "archeval-real-ac854ff35bbd",
+        "nodelist": "holy7c24411",
+        "reason": "",
+        "elapsed_s": 56991,
+        "limit_s": 232440,
+        "gpus": 0,
+        "cpus": 48,
+        "mem_bytes": 53687091200,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1962055",
+        "user": "akiruga",
+        "account": "ydu_lab",
+        "partition": "seas_compute",
+        "state": "R",
+        "name": "cpuagent",
+        "nodelist": "holy7c02505",
+        "reason": "",
+        "elapsed_s": 9095,
+        "limit_s": 172800,
+        "gpus": 0,
+        "cpus": 8,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1981406",
+        "user": "anepal",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "R",
+        "name": "job-monitor",
+        "nodelist": "holy7c04105",
+        "reason": "",
+        "elapsed_s": 2256,
+        "limit_s": 36000,
+        "gpus": 0,
+        "cpus": 2,
+        "mem_bytes": 4294967296,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "61194228",
+        "user": "haoyuchen54",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "R",
+        "name": "labdash",
+        "nodelist": "holy7c24403",
+        "reason": "",
+        "elapsed_s": 2,
+        "limit_s": 600,
+        "gpus": 0,
+        "cpus": 1,
+        "mem_bytes": 2147483648,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      }
+    ],
+    "pending": [
+      {
+        "jobid": "1958669",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1959225",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1959534",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1959224",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1963592",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1961549",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1965355",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1965604",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1981990",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1983775",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1980788",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1948236",
+        "user": "mkrasnow",
+        "account": "ydu_lab",
+        "partition": "gpu_requeue",
+        "state": "PD",
+        "name": "e6",
+        "nodelist": "",
+        "reason": "JobArrayTaskLimit",
+        "elapsed_s": 0,
+        "limit_s": 7200,
+        "gpus": 1,
+        "cpus": 4,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1624899",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "intermediate",
+        "state": "PD",
+        "name": "archwriting_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 302400,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1961552",
+        "user": "akiruga",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_cpu",
+        "state": "PD",
+        "name": "cpuagentkem",
+        "nodelist": "",
+        "reason": "ReqNodeNotAvail, Reserved for maintenance",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 0,
+        "cpus": 8,
+        "mem_bytes": 34359738368,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1961575",
+        "user": "akiruga",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_cpu",
+        "state": "PD",
+        "name": "cpuagentkem",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 151200,
+        "gpus": 0,
+        "cpus": 8,
+        "mem_bytes": 34359738368,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1275970",
+        "user": "runhanhuang",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_h100",
+        "state": "PD",
+        "name": "pear-train",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 16,
+        "cpus": 256,
+        "mem_bytes": 5153960755200,
+        "nodes": 4,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1860500",
+        "user": "scen",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "ld10pix05",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 115200,
+        "gpus": 8,
+        "cpus": 120,
+        "mem_bytes": 1503238553600,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1942789",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 5,
+        "cpus": 80,
+        "mem_bytes": 751619276800,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1942787",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 5,
+        "cpus": 80,
+        "mem_bytes": 751619276800,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1942795",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 5,
+        "cpus": 80,
+        "mem_bytes": 751619276800,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1942794",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 5,
+        "cpus": 80,
+        "mem_bytes": 751619276800,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1942793",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 5,
+        "cpus": 80,
+        "mem_bytes": 751619276800,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1942791",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 5,
+        "cpus": 80,
+        "mem_bytes": 751619276800,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1966087",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "owm-pusht-drift",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 4,
+        "cpus": 32,
+        "mem_bytes": 412316860416,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1968453",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "es-y5-s1",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1968460",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "es-y5-s2",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1968462",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "es-y5-s3",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1968467",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "es-y1-s1",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1968473",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "es-y1-s2",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1968479",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "es-y1-s3",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 85899345920,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1970975",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "aw365-ft1",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 43200,
+        "gpus": 1,
+        "cpus": 12,
+        "mem_bytes": 161061273600,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1968582",
+        "user": "yuyaomit",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "devbase_sft",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 28800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "H200"
+      },
+      {
+        "jobid": "1721805",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "beta_owt_v2corr_pftg",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1638188",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "beta_owt_lmsep",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1638187",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "beta_owt_v2corr",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 8,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1484829",
+        "user": "junxuans",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_requeue",
+        "state": "PD",
+        "name": "TEMHS-arm_c5",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 16200,
+        "gpus": 4,
+        "cpus": 8,
+        "mem_bytes": 257698037760,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1983155",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-wan-grad",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 6600,
+        "gpus": 4,
+        "cpus": 48,
+        "mem_bytes": 644245094400,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1987644",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1664843",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "owtlad_pft",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1664805",
+        "user": "intlee",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "owtlad_nopft",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 137438953472,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1981996",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1978253",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1978252",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1978251",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1978250",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1975549",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1975548",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1975547",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1975546",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1970798",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1970797",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1970795",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1970793",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1969457",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1969455",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1969453",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1969451",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1969449",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1968829",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1968828",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1968827",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1968826",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "QOSMaxGRESPerUser",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1981997",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1982000",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1981998",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1982013",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941970",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941969",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941968",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941967",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941966",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941965",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941964",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941963",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941962",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941961",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1941960",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-eval",
+        "nodelist": "",
+        "reason": "Priority",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 2,
+        "cpus": 32,
+        "mem_bytes": 386547056640,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1983722",
+        "user": "yji01",
+        "account": "kempner_ydu_lab",
+        "partition": "kempner_rtx",
+        "state": "PD",
+        "name": "rlinf-wan-official",
+        "nodelist": "",
+        "reason": "JobHeldUser",
+        "elapsed_s": 0,
+        "limit_s": 172800,
+        "gpus": 4,
+        "cpus": 48,
+        "mem_bytes": 536870912000,
+        "nodes": 1,
+        "gpu_model": "RTX PRO 6000"
+      },
+      {
+        "jobid": "1663611",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "sapphire",
+        "state": "PD",
+        "name": "archeval-real-9a3e532b2295",
+        "nodelist": "",
+        "reason": "ReqNodeNotAvail, Reserved for maintenance",
+        "elapsed_s": 0,
+        "limit_s": 228840,
+        "gpus": 0,
+        "cpus": 8,
+        "mem_bytes": 34896609280,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1624878",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "sapphire",
+        "state": "PD",
+        "name": "archwriting_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "861311",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "sapphire",
+        "state": "PD",
+        "name": "diffusion_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1681956",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "sapphire",
+        "state": "PD",
+        "name": "marl_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1663613",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "seas_compute",
+        "state": "PD",
+        "name": "archeval-real-9a3e532b2295",
+        "nodelist": "",
+        "reason": "ReqNodeNotAvail, UnavailableNodes:holy7c[24105,24208],holy8a[14401,29612]",
+        "elapsed_s": 0,
+        "limit_s": 228840,
+        "gpus": 0,
+        "cpus": 8,
+        "mem_bytes": 34896609280,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1624879",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "seas_compute",
+        "state": "PD",
+        "name": "archwriting_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "861312",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "seas_compute",
+        "state": "PD",
+        "name": "diffusion_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1681960",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "seas_compute",
+        "state": "PD",
+        "name": "marl_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1962068",
+        "user": "akiruga",
+        "account": "ydu_lab",
+        "partition": "seas_compute,shared,sapphire",
+        "state": "PD",
+        "name": "cpuagent",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 151200,
+        "gpus": 0,
+        "cpus": 8,
+        "mem_bytes": 17179869184,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1965260",
+        "user": "xmyang",
+        "account": "ydu_lab",
+        "partition": "seas_gpu,gpu,gpu_requeue",
+        "state": "PD",
+        "name": "cs_b_code",
+        "nodelist": "",
+        "reason": "Dependency",
+        "elapsed_s": 0,
+        "limit_s": 14400,
+        "gpus": 1,
+        "cpus": 16,
+        "mem_bytes": 103079215104,
+        "nodes": 1,
+        "gpu_model": "A100"
+      },
+      {
+        "jobid": "61194230",
+        "user": "haoyuchen54",
+        "account": "ydu_lab",
+        "partition": "serial_requeue,sapphire,shared",
+        "state": "PD",
+        "name": "roster",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 900,
+        "gpus": 0,
+        "cpus": 1,
+        "mem_bytes": 2147483648,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "61194229",
+        "user": "haoyuchen54",
+        "account": "ydu_lab",
+        "partition": "serial_requeue,shared,sapphire",
+        "state": "PD",
+        "name": "labdash_alert",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 600,
+        "gpus": 0,
+        "cpus": 1,
+        "mem_bytes": 2147483648,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "61194231",
+        "user": "haoyuchen54",
+        "account": "ydu_lab",
+        "partition": "serial_requeue,shared,sapphire",
+        "state": "PD",
+        "name": "ownerscan_submit",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 900,
+        "gpus": 0,
+        "cpus": 1,
+        "mem_bytes": 2147483648,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "51087842",
+        "user": "akiruga",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "PD",
+        "name": "gpuwatch",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 300,
+        "gpus": 0,
+        "cpus": 1,
+        "mem_bytes": 524288000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1624873",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "PD",
+        "name": "archwriting_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "1681949",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "PD",
+        "name": "marl_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      },
+      {
+        "jobid": "861307",
+        "user": "chenyuwang",
+        "account": "ydu_lab",
+        "partition": "shared",
+        "state": "PD",
+        "name": "diffusion_renew",
+        "nodelist": "",
+        "reason": "BeginTime",
+        "elapsed_s": 0,
+        "limit_s": 259200,
+        "gpus": 0,
+        "cpus": 4,
+        "mem_bytes": 33554432000,
+        "nodes": 1,
+        "gpu_model": "unspecified"
+      }
+    ],
+    "other": []
+  },
+  "users": [
+    {
+      "running_jobs": 24,
+      "running_gpus": 34,
+      "running_cpus": 496,
+      "pending_jobs": 54,
+      "pending_gpus": 125,
+      "gpu_seconds_inflight": 295382,
+      "gpu_hours_7d": 2346.0,
+      "gpu_hours_30d": 9821.0,
+      "storage_bytes": 2153926098944,
+      "user": "yji01"
+    },
+    {
+      "running_jobs": 6,
+      "running_gpus": 12,
+      "running_cpus": 96,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 226924,
+      "gpu_hours_7d": 216.0,
+      "gpu_hours_30d": 1778.0,
+      "storage_bytes": 14258217680896,
+      "user": "zhentingqi"
+    },
+    {
+      "running_jobs": 12,
+      "running_gpus": 12,
+      "running_cpus": 96,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 2004674,
+      "gpu_hours_7d": 775.0,
+      "gpu_hours_30d": 1461.0,
+      "storage_bytes": 980326285312,
+      "user": "zoewu"
+    },
+    {
+      "running_jobs": 9,
+      "running_gpus": 9,
+      "running_cpus": 140,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 183698,
+      "gpu_hours_7d": 1422.0,
+      "gpu_hours_30d": 12980.0,
+      "storage_bytes": 3314641010688,
+      "user": "susielu"
+    },
+    {
+      "running_jobs": 1,
+      "running_gpus": 8,
+      "running_cpus": 64,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 385384,
+      "gpu_hours_7d": 110.0,
+      "gpu_hours_30d": 1152.0,
+      "storage_bytes": 20566450896896,
+      "user": "xswu"
+    },
+    {
+      "running_jobs": 8,
+      "running_gpus": 8,
+      "running_cpus": 120,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 581835,
+      "gpu_hours_7d": 507.0,
+      "gpu_hours_30d": 4871.0,
+      "storage_bytes": 9853728718848,
+      "user": "xczhang"
+    },
+    {
+      "running_jobs": 5,
+      "running_gpus": 6,
+      "running_cpus": 80,
+      "pending_jobs": 1,
+      "pending_gpus": 1,
+      "gpu_seconds_inflight": 274662,
+      "gpu_hours_7d": 1944.0,
+      "gpu_hours_30d": 2493.0,
+      "storage_bytes": 337154932736,
+      "user": "xmyang"
+    },
+    {
+      "running_jobs": 6,
+      "running_gpus": 6,
+      "running_cpus": 64,
+      "pending_jobs": 5,
+      "pending_gpus": 5,
+      "gpu_seconds_inflight": 449306,
+      "gpu_hours_7d": 1412.0,
+      "gpu_hours_30d": 5226.0,
+      "storage_bytes": 2688649527296,
+      "user": "intlee"
+    },
+    {
+      "running_jobs": 6,
+      "running_gpus": 6,
+      "running_cpus": 96,
+      "pending_jobs": 1,
+      "pending_gpus": 1,
+      "gpu_seconds_inflight": 64547,
+      "gpu_hours_7d": 1073.0,
+      "gpu_hours_30d": 3339.0,
+      "storage_bytes": 367539519488,
+      "user": "yuyaomit"
+    },
+    {
+      "running_jobs": 5,
+      "running_gpus": 5,
+      "running_cpus": 80,
+      "pending_jobs": 1,
+      "pending_gpus": 16,
+      "gpu_seconds_inflight": 225367,
+      "gpu_hours_7d": 1785.0,
+      "gpu_hours_30d": 2639.0,
+      "storage_bytes": 5848769777664,
+      "user": "runhanhuang"
+    },
+    {
+      "running_jobs": 1,
+      "running_gpus": 4,
+      "running_cpus": 8,
+      "pending_jobs": 1,
+      "pending_gpus": 4,
+      "gpu_seconds_inflight": 38236,
+      "gpu_hours_7d": 1312.0,
+      "gpu_hours_30d": 1943.0,
+      "storage_bytes": 572431269888,
+      "user": "junxuans"
+    },
+    {
+      "running_jobs": 4,
+      "running_gpus": 4,
+      "running_cpus": 16,
+      "pending_jobs": 12,
+      "pending_gpus": 12,
+      "gpu_seconds_inflight": 3389,
+      "gpu_hours_7d": 216.0,
+      "gpu_hours_30d": 337.0,
+      "storage_bytes": 120651251712,
+      "user": "mkrasnow"
+    },
+    {
+      "running_jobs": 1,
+      "running_gpus": 1,
+      "running_cpus": 12,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 73166,
+      "gpu_hours_7d": 288.0,
+      "gpu_hours_30d": 3211.0,
+      "storage_bytes": 866188787712,
+      "user": "wiko"
+    },
+    {
+      "running_jobs": 1,
+      "running_gpus": 0,
+      "running_cpus": 8,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 23.0,
+      "gpu_hours_30d": 663.0,
+      "storage_bytes": 460635242496,
+      "user": "bradya"
+    },
+    {
+      "running_jobs": 4,
+      "running_gpus": 0,
+      "running_cpus": 60,
+      "pending_jobs": 12,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 211.0,
+      "gpu_hours_30d": 2359.0,
+      "storage_bytes": 6367289016320,
+      "user": "chenyuwang"
+    },
+    {
+      "running_jobs": 1,
+      "running_gpus": 0,
+      "running_cpus": 8,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 311.0,
+      "gpu_hours_30d": 1325.0,
+      "storage_bytes": 1480689975296,
+      "user": "haonan"
+    },
+    {
+      "running_jobs": 1,
+      "running_gpus": 0,
+      "running_cpus": 8,
+      "pending_jobs": 4,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 357.0,
+      "gpu_hours_30d": 6529.0,
+      "storage_bytes": 9756018212864,
+      "user": "akiruga"
+    },
+    {
+      "running_jobs": 1,
+      "running_gpus": 0,
+      "running_cpus": 2,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 83.0,
+      "gpu_hours_30d": 533.0,
+      "storage_bytes": 337154932736,
+      "user": "anepal"
+    },
+    {
+      "running_jobs": 1,
+      "running_gpus": 0,
+      "running_cpus": 1,
+      "pending_jobs": 3,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 10328473600,
+      "user": "haoyuchen54"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 1,
+      "pending_gpus": 8,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 327.0,
+      "gpu_hours_30d": 1931.0,
+      "storage_bytes": 1416265465856,
+      "user": "scen"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 9.0,
+      "gpu_hours_30d": 21.0,
+      "storage_bytes": 195421011968,
+      "user": "ayang071"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 255.0,
+      "gpu_hours_30d": 1405.0,
+      "storage_bytes": 20433306910720,
+      "user": "ecakar"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 249.0,
+      "gpu_hours_30d": 592.0,
+      "storage_bytes": 583041810432,
+      "user": "ggranchoduartefern"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 285.0,
+      "gpu_hours_30d": 1820.0,
+      "storage_bytes": 6033614307328,
+      "user": "gxu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 37.0,
+      "gpu_hours_30d": 207.0,
+      "storage_bytes": 673709031424,
+      "user": "hangle"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 141.0,
+      "gpu_hours_30d": 4164.0,
+      "storage_bytes": 14958331953152,
+      "user": "hbalim"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 725.0,
+      "gpu_hours_30d": 1907.0,
+      "storage_bytes": 1574105513984,
+      "user": "jcshi"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 713.0,
+      "gpu_hours_30d": 1280.0,
+      "storage_bytes": 1078036791296,
+      "user": "jfan425"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 80.0,
+      "gpu_hours_30d": 1375.0,
+      "storage_bytes": 679678574592,
+      "user": "rhoffman"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 193.0,
+      "gpu_hours_30d": 243.0,
+      "storage_bytes": 2033667014656,
+      "user": "sliaw"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 2.0,
+      "gpu_hours_30d": 4.0,
+      "storage_bytes": 459929550848,
+      "user": "wfy"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 371.0,
+      "gpu_hours_30d": 3479.0,
+      "storage_bytes": 593025302528,
+      "user": "willgao"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 198.0,
+      "gpu_hours_30d": 585.0,
+      "storage_bytes": 6403796238336,
+      "user": "adou"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 40.0,
+      "gpu_hours_30d": 669.0,
+      "storage_bytes": 942745321472,
+      "user": "alaprevotte"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 11.0,
+      "gpu_hours_30d": 20.0,
+      "storage_bytes": 294205259776,
+      "user": "ashleyzheng"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 806380109824,
+      "user": "byu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 770.0,
+      "gpu_hours_30d": 811.0,
+      "storage_bytes": 715112054784,
+      "user": "ege"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 667734245376,
+      "user": "hhe"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 747.0,
+      "gpu_hours_30d": 3826.0,
+      "storage_bytes": 3483072724992,
+      "user": "hzeng"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 289.0,
+      "gpu_hours_30d": 1387.0,
+      "storage_bytes": 1935705899008,
+      "user": "lynnixzou"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 40.0,
+      "gpu_hours_30d": 204.0,
+      "storage_bytes": 404800667648,
+      "user": "marina"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 539244888064,
+      "user": "sjmathy"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "tic935"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 24.0,
+      "gpu_hours_30d": 3415.0,
+      "storage_bytes": 3119627894784,
+      "user": "zhiyi24"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 9.0,
+      "storage_bytes": 244285702144,
+      "user": "akaran"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 2671.0,
+      "storage_bytes": 9507983851520,
+      "user": "asethi"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 122.0,
+      "storage_bytes": 671088640000,
+      "user": "atong"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 12.0,
+      "storage_bytes": 161061273600,
+      "user": "celindaz"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 584.0,
+      "storage_bytes": 758061727744,
+      "user": "dmejiagonzalez"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 7817914220544,
+      "user": "mbalcerak"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 48.0,
+      "storage_bytes": 0,
+      "user": "aoarga"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 2.0,
+      "storage_bytes": 12310282240,
+      "user": "arma"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 133.0,
+      "storage_bytes": 3255150051328,
+      "user": "celiazhang"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 164282499072,
+      "user": "chengxiz"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "dli90"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 639.0,
+      "storage_bytes": 331786223616,
+      "user": "dma04"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 994.0,
+      "storage_bytes": 352619331584,
+      "user": "ewen"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 183609851904,
+      "user": "jaysonzlin"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 3.0,
+      "storage_bytes": 2083520512,
+      "user": "lzhong"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 42.0,
+      "storage_bytes": 1122060206080,
+      "user": "rsaha"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 12.0,
+      "storage_bytes": 124554051584,
+      "user": "surajrdy"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 8.0,
+      "storage_bytes": 26682064896,
+      "user": "wchen32"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 1129112928256,
+      "user": "wye"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 120.0,
+      "storage_bytes": 1608465252352,
+      "user": "zhwang"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 43182456832,
+      "user": "zliu123"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 47.0,
+      "storage_bytes": 1797443813376,
+      "user": "zsu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 30429843292160,
+      "user": "zpan"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 21358872363008,
+      "user": "pranavsitaraman"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 17630573363200,
+      "user": "hlillemark"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 2929167695872,
+      "user": "bdesinghu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 1348619730944,
+      "user": "agladstone"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 1312112508928,
+      "user": "shixuang"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 1538672033792,
+      "user": "cbrownpinilla"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 1050119503872,
+      "user": "sagrawal10"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 750545534976,
+      "user": "yxma"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 557272006656,
+      "user": "angelicakim"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 459561500672,
+      "user": "wjiang"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 357556027392,
+      "user": "hangxing"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 458487758848,
+      "user": "xyu630"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 150323855360,
+      "user": "hrma"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 88053121024,
+      "user": "dachuanzhao"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 77527535616,
+      "user": "angelz"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 75775344640,
+      "user": "haoyux"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 157219291136,
+      "user": "xinweisong"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 92136275968,
+      "user": "amei19"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 68521984,
+      "user": "boyuanc"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 1374466048,
+      "user": "raywang4"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 74595696640,
+      "user": "agopalakrishnan"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 24703401984,
+      "user": "akshitsingh"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 33418117120,
+      "user": "alexishu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "alliu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "atamhane"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "azabelo"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "bzhu111"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "chaoqi"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 17705205760,
+      "user": "chengz12"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "evazhu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 6006243328,
+      "user": "hcheung"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "hkang342"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "ivohra"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "jerryhua"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "jun2026"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "jzheng7"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "lbyng"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 146028888064,
+      "user": "lilliansun"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "oscarhuang"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 2672543399936,
+      "user": "rcai"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "whyz"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 6325010432,
+      "user": "yanbowang"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 610959097856,
+      "user": "ydu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "yhluo"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "yichuans"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "ylanaxu"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "yujiazeng"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 7475298304,
+      "user": "zhiyanli"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "*space*"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "under"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 626688,
+      "user": "hguan"
+    },
+    {
+      "running_jobs": 0,
+      "running_gpus": 0,
+      "running_cpus": 0,
+      "pending_jobs": 0,
+      "pending_gpus": 0,
+      "gpu_seconds_inflight": 0,
+      "gpu_hours_7d": 0.0,
+      "gpu_hours_30d": 0.0,
+      "storage_bytes": 0,
+      "user": "tianyuan"
+    }
+  ],
+  "gpu_models": {
+    "RTX PRO 6000": 40,
+    "H100": 17,
+    "A100": 33,
+    "H200": 25
+  },
+  "partitions": {
+    "kempner_rtx": {
+      "running_gpus": 34,
+      "pending_gpus": 86
+    },
+    "kempner_requeue": {
+      "running_gpus": 47,
+      "pending_gpus": 57
+    },
+    "kempner_h100": {
+      "running_gpus": 12,
+      "pending_gpus": 16
+    },
+    "seas_gpu": {
+      "running_gpus": 5,
+      "pending_gpus": 0
+    },
+    "kempner_h200": {
+      "running_gpus": 12,
+      "pending_gpus": 0
+    },
+    "gpu": {
+      "running_gpus": 1,
+      "pending_gpus": 0
+    },
+    "gpu_requeue": {
+      "running_gpus": 4,
+      "pending_gpus": 12
+    },
+    "sapphire": {
+      "running_gpus": 0,
+      "pending_gpus": 0
+    },
+    "shared": {
+      "running_gpus": 0,
+      "pending_gpus": 0
+    },
+    "intermediate": {
+      "running_gpus": 0,
+      "pending_gpus": 0
+    },
+    "seas_compute": {
+      "running_gpus": 0,
+      "pending_gpus": 0
+    },
+    "kempner_cpu": {
+      "running_gpus": 0,
+      "pending_gpus": 0
+    },
+    "seas_compute,shared,sapphire": {
+      "running_gpus": 0,
+      "pending_gpus": 0
+    },
+    "seas_gpu,gpu,gpu_requeue": {
+      "running_gpus": 0,
+      "pending_gpus": 1
+    },
+    "serial_requeue,sapphire,shared": {
+      "running_gpus": 0,
+      "pending_gpus": 0
+    },
+    "serial_requeue,shared,sapphire": {
+      "running_gpus": 0,
+      "pending_gpus": 0
+    }
+  },
+  "sreport_7d": {
+    "by_user": {
+      "akiruga": {
+        "kempner_ydu_lab": 336.0,
+        "ydu_lab": 21.0
+      },
+      "ayang071": {
+        "kempner_ydu_lab": 9.0
+      },
+      "bradya": {
+        "kempner_ydu_lab": 23.0,
+        "ydu_lab": 0.0
+      },
+      "chenyuwang": {
+        "kempner_ydu_lab": 211.0,
+        "ydu_lab": 0.0
+      },
+      "ecakar": {
+        "kempner_ydu_lab": 255.0,
+        "ydu_lab": 0.0
+      },
+      "ggranchoduartefern": {
+        "kempner_ydu_lab": 249.0
+      },
+      "gxu": {
+        "kempner_ydu_lab": 103.0,
+        "ydu_lab": 182.0
+      },
+      "hangle": {
+        "kempner_ydu_lab": 37.0,
+        "ydu_lab": 0.0
+      },
+      "haonan": {
+        "kempner_ydu_lab": 311.0,
+        "ydu_lab": 0.0
+      },
+      "hbalim": {
+        "kempner_ydu_lab": 141.0
+      },
+      "intlee": {
+        "kempner_ydu_lab": 1346.0,
+        "ydu_lab": 66.0
+      },
+      "jcshi": {
+        "kempner_ydu_lab": 287.0,
+        "ydu_lab": 438.0
+      },
+      "jfan425": {
+        "kempner_ydu_lab": 713.0,
+        "ydu_lab": 0.0
+      },
+      "junxuans": {
+        "kempner_ydu_lab": 1085.0,
+        "ydu_lab": 227.0
+      },
+      "rhoffman": {
+        "kempner_ydu_lab": 44.0,
+        "ydu_lab": 36.0
+      },
+      "runhanhuang": {
+        "kempner_ydu_lab": 1785.0,
+        "ydu_lab": 0.0
+      },
+      "scen": {
+        "kempner_ydu_lab": 327.0
+      },
+      "sliaw": {
+        "kempner_ydu_lab": 193.0
+      },
+      "susielu": {
+        "kempner_ydu_lab": 768.0,
+        "ydu_lab": 654.0
+      },
+      "wfy": {
+        "kempner_ydu_lab": 2.0,
+        "ydu_lab": 0.0
+      },
+      "wiko": {
+        "kempner_ydu_lab": 288.0,
+        "ydu_lab": 0.0
+      },
+      "willgao": {
+        "kempner_ydu_lab": 54.0,
+        "ydu_lab": 317.0
+      },
+      "xczhang": {
+        "kempner_ydu_lab": 506.0,
+        "ydu_lab": 1.0
+      },
+      "xswu": {
+        "kempner_ydu_lab": 110.0,
+        "ydu_lab": 0.0
+      },
+      "yji01": {
+        "kempner_ydu_lab": 2334.0,
+        "ydu_lab": 12.0
+      },
+      "yuyaomit": {
+        "kempner_ydu_lab": 1073.0,
+        "ydu_lab": 0.0
+      },
+      "zhentingqi": {
+        "kempner_ydu_lab": 216.0
+      },
+      "zoewu": {
+        "kempner_ydu_lab": 775.0
+      },
+      "adou": {
+        "ydu_lab": 198.0
+      },
+      "alaprevotte": {
+        "ydu_lab": 40.0
+      },
+      "anepal": {
+        "ydu_lab": 83.0
+      },
+      "ashleyzheng": {
+        "ydu_lab": 11.0
+      },
+      "byu": {
+        "ydu_lab": 0.0
+      },
+      "ege": {
+        "ydu_lab": 770.0
+      },
+      "haoyuchen54": {
+        "ydu_lab": 0.0
+      },
+      "hhe": {
+        "ydu_lab": 0.0
+      },
+      "hzeng": {
+        "ydu_lab": 747.0
+      },
+      "lynnixzou": {
+        "ydu_lab": 289.0
+      },
+      "marina": {
+        "ydu_lab": 40.0
+      },
+      "mkrasnow": {
+        "ydu_lab": 216.0
+      },
+      "sjmathy": {
+        "ydu_lab": 0.0
+      },
+      "tic935": {
+        "ydu_lab": 0.0
+      },
+      "xmyang": {
+        "ydu_lab": 1944.0
+      },
+      "zhiyi24": {
+        "ydu_lab": 24.0
+      }
+    },
+    "by_account": {
+      "kempner_ydu_lab": 13584.0,
+      "ydu_lab": 6318.0
+    },
+    "days": 7
+  },
+  "sreport_30d": {
+    "by_user": {
+      "akaran": {
+        "kempner_ydu_lab": 9.0
+      },
+      "akiruga": {
+        "kempner_ydu_lab": 5370.0,
+        "ydu_lab": 1159.0
+      },
+      "alaprevotte": {
+        "kempner_ydu_lab": 264.0,
+        "ydu_lab": 405.0
+      },
+      "asethi": {
+        "kempner_ydu_lab": 2651.0,
+        "ydu_lab": 20.0
+      },
+      "atong": {
+        "kempner_ydu_lab": 99.0,
+        "ydu_lab": 23.0
+      },
+      "ayang071": {
+        "kempner_ydu_lab": 21.0
+      },
+      "bradya": {
+        "kempner_ydu_lab": 663.0,
+        "ydu_lab": 0.0
+      },
+      "celindaz": {
+        "kempner_ydu_lab": 7.0,
+        "ydu_lab": 5.0
+      },
+      "chenyuwang": {
+        "kempner_ydu_lab": 2070.0,
+        "ydu_lab": 289.0
+      },
+      "dmejiagonzalez": {
+        "kempner_ydu_lab": 584.0
+      },
+      "ecakar": {
+        "kempner_ydu_lab": 1303.0,
+        "ydu_lab": 102.0
+      },
+      "ggranchoduartefern": {
+        "kempner_ydu_lab": 592.0
+      },
+      "gxu": {
+        "kempner_ydu_lab": 1230.0,
+        "ydu_lab": 590.0
+      },
+      "hangle": {
+        "kempner_ydu_lab": 207.0,
+        "ydu_lab": 0.0
+      },
+      "haonan": {
+        "kempner_ydu_lab": 1325.0,
+        "ydu_lab": 0.0
+      },
+      "hbalim": {
+        "kempner_ydu_lab": 4164.0
+      },
+      "intlee": {
+        "kempner_ydu_lab": 4584.0,
+        "ydu_lab": 642.0
+      },
+      "jcshi": {
+        "kempner_ydu_lab": 1211.0,
+        "ydu_lab": 696.0
+      },
+      "jfan425": {
+        "kempner_ydu_lab": 1219.0,
+        "ydu_lab": 61.0
+      },
+      "junxuans": {
+        "kempner_ydu_lab": 1557.0,
+        "ydu_lab": 386.0
+      },
+      "mbalcerak": {
+        "kempner_ydu_lab": 0.0
+      },
+      "rhoffman": {
+        "kempner_ydu_lab": 1300.0,
+        "ydu_lab": 75.0
+      },
+      "runhanhuang": {
+        "kempner_ydu_lab": 2639.0,
+        "ydu_lab": 0.0
+      },
+      "scen": {
+        "kempner_ydu_lab": 1931.0,
+        "ydu_lab": 0.0
+      },
+      "sliaw": {
+        "kempner_ydu_lab": 243.0
+      },
+      "susielu": {
+        "kempner_ydu_lab": 9638.0,
+        "ydu_lab": 3342.0
+      },
+      "wfy": {
+        "kempner_ydu_lab": 4.0,
+        "ydu_lab": 0.0
+      },
+      "wiko": {
+        "kempner_ydu_lab": 1805.0,
+        "ydu_lab": 1406.0
+      },
+      "willgao": {
+        "kempner_ydu_lab": 115.0,
+        "ydu_lab": 3364.0
+      },
+      "xczhang": {
+        "kempner_ydu_lab": 4611.0,
+        "ydu_lab": 260.0
+      },
+      "xswu": {
+        "kempner_ydu_lab": 1147.0,
+        "ydu_lab": 5.0
+      },
+      "yji01": {
+        "kempner_ydu_lab": 9793.0,
+        "ydu_lab": 28.0
+      },
+      "yuyaomit": {
+        "kempner_ydu_lab": 3339.0,
+        "ydu_lab": 0.0
+      },
+      "zhentingqi": {
+        "kempner_ydu_lab": 1778.0
+      },
+      "zhiyi24": {
+        "kempner_ydu_lab": 2903.0,
+        "ydu_lab": 512.0
+      },
+      "zoewu": {
+        "kempner_ydu_lab": 1461.0
+      },
+      "adou": {
+        "ydu_lab": 585.0
+      },
+      "anepal": {
+        "ydu_lab": 533.0
+      },
+      "aoarga": {
+        "ydu_lab": 48.0
+      },
+      "arma": {
+        "ydu_lab": 2.0
+      },
+      "ashleyzheng": {
+        "ydu_lab": 20.0
+      },
+      "byu": {
+        "ydu_lab": 0.0
+      },
+      "celiazhang": {
+        "ydu_lab": 133.0
+      },
+      "chengxiz": {
+        "ydu_lab": 0.0
+      },
+      "dli90": {
+        "ydu_lab": 0.0
+      },
+      "dma04": {
+        "ydu_lab": 639.0
+      },
+      "ege": {
+        "ydu_lab": 811.0
+      },
+      "ewen": {
+        "ydu_lab": 994.0
+      },
+      "haoyuchen54": {
+        "ydu_lab": 0.0
+      },
+      "hhe": {
+        "ydu_lab": 0.0
+      },
+      "hzeng": {
+        "ydu_lab": 3826.0
+      },
+      "jaysonzlin": {
+        "ydu_lab": 0.0
+      },
+      "lynnixzou": {
+        "ydu_lab": 1387.0
+      },
+      "lzhong": {
+        "ydu_lab": 3.0
+      },
+      "marina": {
+        "ydu_lab": 204.0
+      },
+      "mkrasnow": {
+        "ydu_lab": 337.0
+      },
+      "rsaha": {
+        "ydu_lab": 42.0
+      },
+      "sjmathy": {
+        "ydu_lab": 0.0
+      },
+      "surajrdy": {
+        "ydu_lab": 12.0
+      },
+      "tic935": {
+        "ydu_lab": 0.0
+      },
+      "wchen32": {
+        "ydu_lab": 8.0
+      },
+      "wye": {
+        "ydu_lab": 0.0
+      },
+      "xmyang": {
+        "ydu_lab": 2493.0
+      },
+      "zhwang": {
+        "ydu_lab": 120.0
+      },
+      "zliu123": {
+        "ydu_lab": 0.0
+      },
+      "zsu": {
+        "ydu_lab": 47.0
+      }
+    },
+    "by_account": {
+      "kempner_ydu_lab": 71837.0,
+      "ydu_lab": 25614.0
+    },
+    "days": 30
+  },
+  "fairshare": {
+    "kempner_ydu_lab": {
+      "raw_shares": "99330",
+      "norm_shares": 0.027886,
+      "raw_usage": 36607420148.0,
+      "effective_usage": 0.042292,
+      "level_fs": 0.0
+    },
+    "ydu_lab": {
+      "raw_shares": "42197",
+      "norm_shares": 0.011846,
+      "raw_usage": 16675263477.0,
+      "effective_usage": 0.019267,
+      "level_fs": 0.0
+    }
+  },
+  "storage": [
+    {
+      "group": "ydu_lab",
+      "path": "/n/lab_storage/ydu_lab",
+      "used_bytes": 104629474951168,
+      "quota_bytes": 109951162777600,
+      "files": null,
+      "file_quota": null,
+      "updated": "2026-12-12 14:15:03",
+      "source": "df-fileset"
+    },
+    {
+      "group": "ydu_lab",
+      "path": "/n/netscratch",
+      "used_bytes": 54865630226022,
+      "quota_bytes": 54975581388800,
+      "files": 88726626,
+      "file_quota": 100000000,
+      "updated": "2026-12-12 14:10:05",
+      "source": "quota"
+    },
+    {
+      "group": "kempner_ydu_lab",
+      "path": "/n/netscratch",
+      "used_bytes": 35844079065497,
+      "quota_bytes": 54975581388800,
+      "files": 70502534,
+      "file_quota": 100000000,
+      "updated": "2026-12-12 14:10:05",
+      "source": "quota"
+    },
+    {
+      "group": "ydu_lab",
+      "path": "/n/holylabs",
+      "used_bytes": 4178144185548,
+      "quota_bytes": 4398046511104,
+      "files": 9989869,
+      "file_quota": 10000000,
+      "updated": "2026-12-12 14:10:05",
+      "source": "quota"
+    },
+    {
+      "group": "kempner_ydu_lab",
+      "path": "/n/holylabs",
+      "used_bytes": 3628388371660,
+      "quota_bytes": 4398046511104,
+      "files": 3606214,
+      "file_quota": 10000000,
+      "updated": "2026-12-12 14:10:05",
+      "source": "quota"
+    }
+  ],
+  "storage_by_user": [
+    {
+      "path": "/n/netscratch",
+      "groups": [
+        "ydu_lab",
+        "kempner_ydu_lab"
+      ],
+      "updated": "2026-12-12 00:38:14",
+      "rows": [
+        {
+          "user": "zpan",
+          "bytes": 26714696581120,
+          "files": 515000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "pranavsitaraman",
+          "bytes": 20947629244416,
+          "files": 7436000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xswu",
+          "bytes": 20566450896896,
+          "files": 12176000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ecakar",
+          "bytes": 20433306910720,
+          "files": 1736000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hlillemark",
+          "bytes": 17592186044416,
+          "files": 246000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hbalim",
+          "bytes": 14912126451712,
+          "files": 2091000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zhentingqi",
+          "bytes": 10572061999104,
+          "files": 8300000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "akiruga",
+          "bytes": 9626095452160,
+          "files": 12724000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "asethi",
+          "bytes": 9385577283584,
+          "files": 29172000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xczhang",
+          "bytes": 8642547941376,
+          "files": 16265000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "adou",
+          "bytes": 6241661222912,
+          "files": 1481000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "chenyuwang",
+          "bytes": 6154688135168,
+          "files": 37174000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "gxu",
+          "bytes": 5945308479488,
+          "files": 2350000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "runhanhuang",
+          "bytes": 5848671715328,
+          "files": 15661000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hzeng",
+          "bytes": 3478923509760,
+          "files": 8146000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "celiazhang",
+          "bytes": 3194381926400,
+          "files": 7468000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zhiyi24",
+          "bytes": 3049426780160,
+          "files": 29775000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "bdesinghu",
+          "bytes": 2560874250240,
+          "files": 2311000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "intlee",
+          "bytes": 2474974904320,
+          "files": 1235000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "susielu",
+          "bytes": 2459942518784,
+          "files": 2957000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "lynnixzou",
+          "bytes": 1929514057728,
+          "files": 1088000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "sliaw",
+          "bytes": 1812476198912,
+          "files": 678000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zsu",
+          "bytes": 1797443813376,
+          "files": 3135000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jcshi",
+          "bytes": 1574105513984,
+          "files": 1965000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "haonan",
+          "bytes": 1480689975296,
+          "files": 335000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zhwang",
+          "bytes": 1409823014912,
+          "files": 590000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "agladstone",
+          "bytes": 1348619730944,
+          "files": 188000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "mbalcerak",
+          "bytes": 1318554959872,
+          "files": 255000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "shixuang",
+          "bytes": 1312112508928,
+          "files": 139000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "scen",
+          "bytes": 1287416446976,
+          "files": 978000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "cbrownpinilla",
+          "bytes": 1279900254208,
+          "files": 279000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "rsaha",
+          "bytes": 1122060206080,
+          "files": 902000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wye",
+          "bytes": 1112396529664,
+          "files": 3501000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "sagrawal10",
+          "bytes": 1050119503872,
+          "files": 706000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zoewu",
+          "bytes": 980326285312,
+          "files": 2806000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "alaprevotte",
+          "bytes": 942745321472,
+          "files": 79589,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wiko",
+          "bytes": 851477266432,
+          "files": 1809000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jfan425",
+          "bytes": 847182299136,
+          "files": 40320,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "byu",
+          "bytes": 806380109824,
+          "files": 373000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "dmejiagonzalez",
+          "bytes": 758061727744,
+          "files": 235000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yxma",
+          "bytes": 750545534976,
+          "files": 51285,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ege",
+          "bytes": 715112054784,
+          "files": 701000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "atong",
+          "bytes": 671088640000,
+          "files": 153000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hhe",
+          "bytes": 659277479936,
+          "files": 452000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hangle",
+          "bytes": 653908770816,
+          "files": 373000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yji01",
+          "bytes": 638876385280,
+          "files": 1822000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ggranchoduartefern",
+          "bytes": 583041810432,
+          "files": 273000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "willgao",
+          "bytes": 569083166720,
+          "files": 79367,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "angelicakim",
+          "bytes": 557272006656,
+          "files": 375000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "junxuans",
+          "bytes": 542239621120,
+          "files": 368000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "rhoffman",
+          "bytes": 539018395648,
+          "files": 353000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "sjmathy",
+          "bytes": 506806140928,
+          "files": 2388000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "bradya",
+          "bytes": 460635242496,
+          "files": 8152000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wjiang",
+          "bytes": 459561500672,
+          "files": 278000,
+          "groups": [
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wfy",
+          "bytes": 456340275200,
+          "files": 188000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "marina",
+          "bytes": 404800667648,
+          "files": 276000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hangxing",
+          "bytes": 357556027392,
+          "files": 160000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ewen",
+          "bytes": 351113576448,
+          "files": 2346000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yuyaomit",
+          "bytes": 348966092800,
+          "files": 335000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "anepal",
+          "bytes": 337154932736,
+          "files": 54798,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xmyang",
+          "bytes": 337154932736,
+          "files": 399000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "dma04",
+          "bytes": 331786223616,
+          "files": 604000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ashleyzheng",
+          "bytes": 294205259776,
+          "files": 349000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xyu630",
+          "bytes": 285615325184,
+          "files": 313000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ayang071",
+          "bytes": 195421011968,
+          "files": 190000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "celindaz",
+          "bytes": 161061273600,
+          "files": 200,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hrma",
+          "bytes": 150323855360,
+          "files": 844000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "surajrdy",
+          "bytes": 124554051584,
+          "files": 88036,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "dachuanzhao",
+          "bytes": 79932948480,
+          "files": 44739,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "angelz",
+          "bytes": 77527515136,
+          "files": 29856,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "haoyux",
+          "bytes": 75775344640,
+          "files": 141000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xinweisong",
+          "bytes": 71491911680,
+          "files": 81768,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "amei19",
+          "bytes": 61984473088,
+          "files": 29882,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zliu123",
+          "bytes": 43182456832,
+          "files": 1095000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "mkrasnow",
+          "bytes": 42703257600,
+          "files": 60483,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wchen32",
+          "bytes": 26682064896,
+          "files": 1412,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "arma",
+          "bytes": 12310282240,
+          "files": 1933,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "lzhong",
+          "bytes": 2083520512,
+          "files": 17330,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "akaran",
+          "bytes": 546308096,
+          "files": 849,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "boyuanc",
+          "bytes": 68521984,
+          "files": 333000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "raywang4",
+          "bytes": 831488,
+          "files": 710,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "agopalakrishnan",
+          "bytes": 0,
+          "files": 1161,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "akshitsingh",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "alexishu",
+          "bytes": 0,
+          "files": 67,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "alliu",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "aoarga",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "atamhane",
+          "bytes": 0,
+          "files": 4676,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "azabelo",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "bzhu111",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "chaoqi",
+          "bytes": 0,
+          "files": 3606,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "chengxiz",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "chengz12",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "dli90",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "evazhu",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "haoyuchen54",
+          "bytes": 0,
+          "files": 2289,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hcheung",
+          "bytes": 0,
+          "files": 490,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hkang342",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ivohra",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jaysonzlin",
+          "bytes": 0,
+          "files": 6048,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jerryhua",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jun2026",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jzheng7",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "lbyng",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "lilliansun",
+          "bytes": 0,
+          "files": 7270,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "oscarhuang",
+          "bytes": 0,
+          "files": 2220000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "rcai",
+          "bytes": 0,
+          "files": 231000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "tic935",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "whyz",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yanbowang",
+          "bytes": 0,
+          "files": 58,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ydu",
+          "bytes": 0,
+          "files": 2359000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yhluo",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yichuans",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ylanaxu",
+          "bytes": 0,
+          "files": 3411,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yujiazeng",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zhiyanli",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "*space*",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "under",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hguan",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "tianyuan",
+          "bytes": 0,
+          "files": 1433,
+          "groups": [
+            "kempner_ydu_lab"
+          ]
+        }
+      ],
+      "group_used_bytes": 90709709291519,
+      "group_quota_bytes": 109951162777600
+    },
+    {
+      "path": "/n/holylabs",
+      "groups": [
+        "ydu_lab",
+        "kempner_ydu_lab"
+      ],
+      "updated": "2026-12-12 00:38:14",
+      "rows": [
+        {
+          "user": "mbalcerak",
+          "bytes": 6499359260672,
+          "files": 334000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zpan",
+          "bytes": 3715146711040,
+          "files": 2717000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zhentingqi",
+          "bytes": 3686155681792,
+          "files": 1653000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "rcai",
+          "bytes": 2672543399936,
+          "files": 2026000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yji01",
+          "bytes": 1515049713664,
+          "files": 1342000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xczhang",
+          "bytes": 1211180777472,
+          "files": 1914000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "susielu",
+          "bytes": 854698491904,
+          "files": 1165000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ydu",
+          "bytes": 610959097856,
+          "files": 871000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "pranavsitaraman",
+          "bytes": 411243118592,
+          "files": 958000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "bdesinghu",
+          "bytes": 368293445632,
+          "files": 317000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "cbrownpinilla",
+          "bytes": 258771779584,
+          "files": 2226,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "akaran",
+          "bytes": 243739394048,
+          "files": 5858,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jfan425",
+          "bytes": 230854492160,
+          "files": 353000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "sliaw",
+          "bytes": 221190815744,
+          "files": 383000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "intlee",
+          "bytes": 213674622976,
+          "files": 719000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "chenyuwang",
+          "bytes": 212600881152,
+          "files": 2925000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zhwang",
+          "bytes": 198642237440,
+          "files": 572000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jaysonzlin",
+          "bytes": 183609851904,
+          "files": 988000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xyu630",
+          "bytes": 172872433664,
+          "files": 23581,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "chengxiz",
+          "bytes": 164282499072,
+          "files": 118000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "adou",
+          "bytes": 162135015424,
+          "files": 129000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "lilliansun",
+          "bytes": 146028888064,
+          "files": 455000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "rhoffman",
+          "bytes": 140660178944,
+          "files": 121000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "akiruga",
+          "bytes": 129922760704,
+          "files": 18494,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "scen",
+          "bytes": 128849018880,
+          "files": 569000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "asethi",
+          "bytes": 122406567936,
+          "files": 466000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "gxu",
+          "bytes": 88305827840,
+          "files": 950000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xinweisong",
+          "bytes": 85727379456,
+          "files": 115000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "mkrasnow",
+          "bytes": 77947994112,
+          "files": 45889,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "agopalakrishnan",
+          "bytes": 74595696640,
+          "files": 1906,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zhiyi24",
+          "bytes": 70201114624,
+          "files": 667000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "celiazhang",
+          "bytes": 60768124928,
+          "files": 3685,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hbalim",
+          "bytes": 46205501440,
+          "files": 292000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hlillemark",
+          "bytes": 38387318784,
+          "files": 21171,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "alexishu",
+          "bytes": 33418117120,
+          "files": 107000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "sjmathy",
+          "bytes": 32438747136,
+          "files": 70240,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "junxuans",
+          "bytes": 30191648768,
+          "files": 237000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "amei19",
+          "bytes": 30151802880,
+          "files": 90612,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "akshitsingh",
+          "bytes": 24703401984,
+          "files": 4,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "willgao",
+          "bytes": 23942135808,
+          "files": 1238,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hangle",
+          "bytes": 19800260608,
+          "files": 34342,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yuyaomit",
+          "bytes": 18573426688,
+          "files": 38,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "chengz12",
+          "bytes": 17705205760,
+          "files": 139000,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wye",
+          "bytes": 16716398592,
+          "files": 6630,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wiko",
+          "bytes": 14711521280,
+          "files": 99734,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "haoyuchen54",
+          "bytes": 10328473600,
+          "files": 73867,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hhe",
+          "bytes": 8456765440,
+          "files": 4677,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "dachuanzhao",
+          "bytes": 8120172544,
+          "files": 49046,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zhiyanli",
+          "bytes": 7475298304,
+          "files": 35922,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yanbowang",
+          "bytes": 6325010432,
+          "files": 77095,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "lynnixzou",
+          "bytes": 6191841280,
+          "files": 830,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hcheung",
+          "bytes": 6006243328,
+          "files": 9490,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hzeng",
+          "bytes": 4149215232,
+          "files": 438,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wfy",
+          "bytes": 3589275648,
+          "files": 46043,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ewen",
+          "bytes": 1505755136,
+          "files": 28288,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "raywang4",
+          "bytes": 1373634560,
+          "files": 7186,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "runhanhuang",
+          "bytes": 98062336,
+          "files": 3,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hguan",
+          "bytes": 626688,
+          "files": 5,
+          "groups": [
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "angelz",
+          "bytes": 20480,
+          "files": 4,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "agladstone",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "alaprevotte",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "alliu",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "anepal",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "angelicakim",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "aoarga",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "arma",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ashleyzheng",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "atamhane",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "atong",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ayang071",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "azabelo",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "boyuanc",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "bradya",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "byu",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "bzhu111",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "celindaz",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "chaoqi",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "dli90",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "dma04",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "dmejiagonzalez",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ecakar",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ege",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "evazhu",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ggranchoduartefern",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hangxing",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "haonan",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "haoyux",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hkang342",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "hrma",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ivohra",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jcshi",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jerryhua",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jun2026",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "jzheng7",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "lbyng",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "lzhong",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "marina",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "oscarhuang",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "rsaha",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "sagrawal10",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "shixuang",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "surajrdy",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "tic935",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wchen32",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "whyz",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xmyang",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "xswu",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yhluo",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yichuans",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "ylanaxu",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yujiazeng",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "yxma",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zliu123",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zoewu",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "zsu",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "*space*",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "under",
+          "bytes": 0,
+          "files": 0,
+          "groups": [
+            "ydu_lab",
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "tianyuan",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "kempner_ydu_lab"
+          ]
+        },
+        {
+          "user": "wjiang",
+          "bytes": 0,
+          "files": 1,
+          "groups": [
+            "kempner_ydu_lab"
+          ]
+        }
+      ],
+      "group_used_bytes": 7806532557208,
+      "group_quota_bytes": 8796093022208
+    }
+  ],
+  "folders": [
+    "/n/holylabs/LABS/ydu_lab",
+    "/n/holylabs/LABS/kempner_ydu_lab",
+    "/n/netscratch/ydu_lab",
+    "/n/lab_storage/ydu_lab"
+  ],
+  "totals": {
+    "running_jobs": 97,
+    "pending_jobs": 95,
+    "running_gpus": 115,
+    "pending_gpus": 172,
+    "active_users": 19,
+    "queued_users": 11
+  }
+}
